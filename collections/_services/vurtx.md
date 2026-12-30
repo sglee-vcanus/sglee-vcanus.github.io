@@ -38,6 +38,8 @@ hero:
 
 가공 · 측정 · 운반이 한 사이클 안에 들어갑니다.
 
+<img src="/assets/images/gen/services/vurtx-cell-3d.webp" alt="로봇 11대가 들어간 셀의 3D 화면." style="display:block; width:100%; height:auto; border-radius:6px; margin:0 auto;">
+
 ---
 
 ## 현장에서 반복되는 일
